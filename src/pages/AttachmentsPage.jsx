@@ -100,10 +100,7 @@ export default function AttachmentsPage() {
         <div className="max-w-7xl mx-auto px-4 md:px-8 py-3 text-xs text-slate-500 flex gap-2 items-center">
           <Link to="/" className="hover:text-slate-800 transition-colors">Home</Link>
           <span>/</span>
-          <Link to="/products" className="hover:text-slate-800 transition-colors">Products</Link>
-          <span>/</span>
-          <Link to="/products/machines" className="hover:text-slate-800 transition-colors">Machines</Link>
-          <span>/</span>
+          
           <span className="font-semibold text-slate-700">Tractor Attachments</span>
         </div>
 

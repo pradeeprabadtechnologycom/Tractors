@@ -10,7 +10,6 @@ import MaterialPage from '../pages/MaterialPage'
 import GraderPage from '../pages/GraderPage'
 import AttachmentsPage from '../pages/AttachmentsPage'
 import Machines from '../pages/Machines'
-import AdminPanel from '../pages/AdminPanel'
 
 export const router = createBrowserRouter([
   {
@@ -57,10 +56,7 @@ export const router = createBrowserRouter([
         path: 'applications/:appId',
         element: <Applications />
       },
-      {
-        path: 'admin',
-        element: <AdminPanel />
-      },
+     
       {
         path: '*',
         element: <Home />

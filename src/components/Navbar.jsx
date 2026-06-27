@@ -16,7 +16,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-white w-full shadow-[0_0_10px_rgba(0,0,0,0.31)]">
-      <div className="max-w-7xl mx-auto flex items-stretch justify-between relative min-h-[85px] lg:min-h-[105px]">
+      <div className="mx-auto flex items-stretch justify-between relative min-h-[85px] lg:min-h-[85px]">
 
         <div className="flex items-center py-3 shrink-0">
           <Link to="/" className="flex items-center gap-3 px-3 py-1.5 bg-white hover:shadow transition-shadow">
@@ -60,7 +60,6 @@ export default function Navbar() {
             ></div>
             {/*             
             <nav className="flex items-center gap-6 text-white text-[13px] font-semibold tracking-wide pr-6">
-              <Link to="/about" className="hover:text-[#fc9700] transition-colors">About Us</Link>
               <Link to="/presence" className="hover:text-[#fc9700] transition-colors">Our Presence</Link>
               <Link to="/service" className="hover:text-[#fc9700] transition-colors">Service & Parts</Link>
               <Link to="/download" className="hover:text-[#fc9700] transition-colors">Download</Link>
@@ -102,6 +101,9 @@ export default function Navbar() {
             ></div>
 
             <nav className="flex items-center gap-5 text-slate-900 font-bold pr-2 text-xs lg:text-sm">
+              <Link to="/" className="hover:text-white transition-colors">Home</Link>
+
+              <Link to="/about" className="hover:text-white transition-colors">About Us</Link>
               <Link to="/products/construction-equipments" className="hover:text-white transition-colors">Construction Equipments</Link>
               <Link to="/products/material-handling-equipment" className="hover:text-white transition-colors">Material Handling Equipment</Link>
               <Link to="/products/motor-grader" className="hover:text-white transition-colors">Motor Grader</Link>
@@ -139,11 +141,7 @@ export default function Navbar() {
           <Link to="/products/material-handling-equipment" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Material Handling Equipment</Link>
           <Link to="/products/motor-grader" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Motor Grader</Link>
           <Link to="/products/tractor-attachments" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Tractor Attachments</Link>
-          <Link to="/service" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Service & Parts</Link>
-          <Link to="/download" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Download</Link>
-          <Link to="/career" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Career</Link>
           <Link to="/contact" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Contact Us</Link>
-          <Link to="/admin" onClick={() => setMobileMenuOpen(false)} className="hover:text-amber-500">Admin Panel</Link>
 
         </nav>
       </div>

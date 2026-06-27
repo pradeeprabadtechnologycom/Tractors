@@ -49,13 +49,15 @@ export default function Footer() {
 
         {/* Applications Directory Column */}
         <div className="space-y-4">
-          <h4 className="text-white font-bold tracking-wider uppercase text-xs border-l-2 border-[#fc9700] pl-2">Industry Focus</h4>
+          <h4 className="text-white font-bold tracking-wider uppercase text-xs border-l-2 border-[#fc9700] pl-2">Queck </h4>
           <ul className="space-y-2 text-xs">
-            <li><Link to="/applications/sugar" className="hover:text-[#fc9700] transition-colors">Sugar Industry Solutions</Link></li>
-            <li><Link to="/applications/cotton" className="hover:text-[#fc9700] transition-colors">Cotton Bales & Handling</Link></li>
-            <li><Link to="/applications/bio-coal" className="hover:text-[#fc9700] transition-colors">Bio Coal & Biomass Handling</Link></li>
-            <li><Link to="/applications/road" className="hover:text-[#fc9700] transition-colors">Road & Infrastructure Works</Link></li>
-            <li><Link to="/applications/paper" className="hover:text-[#fc9700] transition-colors">Paper Mill Raw Handling</Link></li>
+            <li>              <Link to="/" className="hover:text-[#fc9700] transition-colors">Home</Link>
+            </li>
+            <li>              <Link to="/about" className="hover:text-[#fc9700] transition-colors">About Us</Link>
+            </li>
+            <li>              <Link to="/contact" className="hover:text-[#fc9700] transition-colors">Contact Us</Link>
+            </li>
+            
           </ul>
         </div>
 
